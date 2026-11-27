@@ -1,0 +1,10 @@
+node_modules/
+target/
+build/
+dist/
+.idea/
+.vscode/
+nbproject/private/
+.env
+.env.*
+application-local.properties
